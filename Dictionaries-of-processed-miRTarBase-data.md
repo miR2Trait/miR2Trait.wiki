@@ -1,7 +1,7 @@
 # Creating Python dictionary data structures of processed miRTarBase data
 
-1. Code::miR.py
-1. Code::miR_inv.py
+1. [Code::miR.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/miR.py)
+1. [Code::miR_inv.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/miR_inv.py)
 
 (1) miR.py
 
