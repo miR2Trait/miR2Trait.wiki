@@ -13,7 +13,9 @@
 
 from Dis_inv import dict_dis 
 
-**Usage**: python Dis.py
+**Usage**: 
+
+>python Dis.py
 
 (2) Dis_inv.py:
 
@@ -25,4 +27,6 @@ from Dis_inv import dict_dis
 
 from Dis import dict_gene 
 
-**Usage**: python Dis_inv.py
+**Usage**: 
+
+>python Dis_inv.py
