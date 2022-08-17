@@ -1,4 +1,4 @@
-# Querying miRBase 
+# Information about miRNAs: supports batch entry.
 
 Code::miRBase_Query.py
 
@@ -8,7 +8,7 @@ First ascertains whether you wish to query a single miRNA or a batch query, then
 
 **Output**:
 
-Returns the Accession#, Sequence and miRBase URL for the miRNA(s)
+Returns the Accession#, Sequence and miRBase URL for the miRNA(s). The miRBase entry provides a comprehensive portal for further information about the desired miRNAs.
 
 **Usage**: python miRBase_Query.py
 
