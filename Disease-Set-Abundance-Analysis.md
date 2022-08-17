@@ -15,7 +15,7 @@ miRNA	"Occurrence count in disease set"
 
 **Usage**: Invoke as
 
-python Disease_Set_Analysis.py 
+> python Disease_Set_Analysis.py 
 
 and follow the prompts
 
