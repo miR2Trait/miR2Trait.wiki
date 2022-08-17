@@ -1,5 +1,8 @@
 # Creating Python dictionary data structures of processed miRTarBase data
 
+1. Code::miR.py
+1. Code::miR_inv.py
+
 (1) miR.py
 
 **Input**: miR.csv in the current path
