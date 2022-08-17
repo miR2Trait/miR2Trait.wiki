@@ -1,4 +1,4 @@
-# Information about miRNAs: supports batch entry.
+# Information about miRNAs: supports batch queries
 
 [Code::miRBase_Query.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/miRBase_Query.py)
 
