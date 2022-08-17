@@ -1,4 +1,4 @@
-# Network Post-processing
+# Network Post-processing to yield consensus central nodes.
 
 Code::Network_postprocess.py
 
