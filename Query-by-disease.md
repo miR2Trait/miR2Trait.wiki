@@ -1,4 +1,4 @@
-# Query_by_disease:
+# Query by disease:
 
 Code:: Query_by_disease.py
 
