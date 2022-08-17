@@ -1,7 +1,7 @@
 # Creating Python dictionary data structures of processed DisGeNET data
 
-1. Code::Dis.py
-1. Code::Dis_inv.py
+1. [Code::Dis.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/Dis.py)
+1. [Code::Dis_inv.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/Dis_inv.py)
 
 (1) Dis.py:
 
