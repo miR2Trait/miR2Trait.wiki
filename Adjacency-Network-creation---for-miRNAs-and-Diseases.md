@@ -1,4 +1,4 @@
-# Creation of miRNA-miRNA interaction networks 
+# Creation of miRNA-miRNA and disease-disease adjacency networks
 
 **Input**:
 Assumes the location of miRNA-Disease.pkl (or, in the case of disease-disease adjacency network creation, location of Disease-miRNA.pkl) file in the current path
