@@ -2,7 +2,7 @@ Welcome to the miR2Trait wiki!
 
 miR2Trait is an integrated resource for investigating miRNA - disease associations.
 
-A description of each resource (data or code) associated with miR2Trait could be found here.
+A description of each resource (data and code) associated with miR2Trait could be found here.
 
 Please be sure to cite us:
 
