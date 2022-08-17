@@ -1,6 +1,6 @@
 # Network post-processing to yield consensus central nodes
 
-Code::Network_postprocess.py
+[Code::Network_postprocess.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/Network_postprocess.py)
 
 **Input**:
 1. topNum: How many top miRNAs to return 
