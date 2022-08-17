@@ -1,4 +1,4 @@
-# Query by miRNA
+# Querying miR2trait by miRNA
 
 Code::Query_by_miRNA.py:
 
