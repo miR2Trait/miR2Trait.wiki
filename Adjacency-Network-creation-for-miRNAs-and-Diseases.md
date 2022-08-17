@@ -1,7 +1,7 @@
 # Creation of miRNA-miRNA and disease-disease adjacency networks
 
-1. Code::createAdjNetwork_miRNA.py
-1. Code::createAdjNetwork_Dis.py 
+1. [Code::createAdjNetwork_miRNA.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/createAdjNetwork_miRNA.py)
+1. [Code::createAdjNetwork_Dis.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/createAdjNetwork_Dis.py) 
 
 **Input**:
 Assumes the location of miRNA-Disease.pkl (or, in the case of disease-disease adjacency network creation, location of Disease-miRNA.pkl) file in the current path
