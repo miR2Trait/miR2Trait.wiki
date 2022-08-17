@@ -1,5 +1,8 @@
 # Creating Python dictionary data structures of processed DisGeNET data
 
+1. Code::Dis.py
+1. Code::Dis_inv.py
+
 (1) Dis.py:
 
 **Input**: Dis.csv in the current path
