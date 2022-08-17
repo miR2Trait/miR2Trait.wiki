@@ -1,6 +1,6 @@
-# Query by disease:
+# Querying miR2Trait by disease:
 
-Code:: Query_by_disease.py
+Code::Query_by_disease.py
 
 **Input**:
 1. Asks for the location of Disease-miRNA.pkl file 
