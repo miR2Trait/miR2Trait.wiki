@@ -1,4 +1,4 @@
-# Querying miR2Trait by disease:
+# Querying miR2Trait by disease
 
 [Code::Query_by_disease.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/Query_by_disease.py)
 
