@@ -1,10 +1,10 @@
 # Querying miR2Trait by disease:
 
-Code::Query_by_disease.py
+[Code::Query_by_disease.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/Query_by_disease.py)
 
 **Input**:
-1. Asks for the location of Disease-miRNA.pkl file 
-1. Enter a disease to search in miR2Trait
+1. Asks for the location of [Disease-miRNA.pkl](https://github.com/miR2Trait/miR2Trait/blob/master/Data/Disease-miRNA.pkl) file 
+1. Enter a disease to search for in miR2Trait
 
 **Output**:
 
