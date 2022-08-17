@@ -12,6 +12,6 @@ Returns all or the user-specified number of diseases associated with the input m
 
 **Usage**:
 
-python Query_by_miRNA.py 
+> python Query_by_miRNA.py 
 
 **Description**: This script can be used to query miR2Trait by miRNA. The given miRNA is searched and the associated diseases are returned. If the user prefers only some number of diseases to be returned, this can be specified. The script performs more or less an exact match; regular expression searches can be performed on the [miR2Trait web-server](https://sas.sastra.edu/pymir18/).
