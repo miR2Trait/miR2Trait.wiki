@@ -11,7 +11,8 @@
 Consensus.txt (in current path): file with the sorted consensus top miRNAs.
 
 **Usage**:
-python Network_postprocess.py topNum measureNum
+
+> python Network_postprocess.py topNum measureNum
 
 **Description**: Script for processing the results from Cytoscape centrality analysis. The CSV output from createAdjNetwork_miRNA.py could be loaded into Cytoscape and the miRNA adjacency network could then be analyzed using the Cytoscape plugin Cytohubba. Cytohubba calculates various centralities (as discussed in the manuscript), and outputs a single file with several centralities calculated. This file is postprocessed to yield the consensus top miRNAs as follows: 
 
