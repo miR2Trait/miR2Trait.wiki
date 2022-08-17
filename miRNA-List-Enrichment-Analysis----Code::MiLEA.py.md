@@ -15,7 +15,7 @@ Disease		Effect-size	P-value		Adj.p-value
 If the option was set to write the output to file, this above information is displayed and also written to a file "miLEA_out.csv" created in the current path.
 
 **Usage**:
-python MiLEA.py miRNA1 mirna2 .... <miRNAs separated by blank space> adj_p-value
+python MiLEA.py miRNA1 mirna2 .... miRNAn adj_p-value
 
 **To reproduce the examples discussed in the manuscript**, the following command-line invocations were used: 
 
