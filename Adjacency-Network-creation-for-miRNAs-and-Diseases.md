@@ -17,9 +17,9 @@ In the case of disease-disease adjacency network, the output is a CSV file ('Dis
 
 **Usage**: Invoke as:
 
-python createAdjNetwork_miRNA.py #to create miRNA-miRNA adjacency network
+> python createAdjNetwork_miRNA.py #to create miRNA-miRNA adjacency network
 
-python createAdjNetwork_Dis.py #to create disease-disease adjacency network
+> python createAdjNetwork_Dis.py #to create disease-disease adjacency network
 
 **Description**: Uses the information contained in miR2Trait to create an adjacency network of miRNAs based on strength of shared diseases. Two miRNAs are linked if they mediate at least one common disease. The edges are weighted by the size of (-log10 of adj.p-value) of the contingency table between the two miRNAs. The rows are sorted by the odds-ratio, and to preserve the ability to analyze these networks, the top 10,000 edges could be used. The disease enrichment between a pair of miRNAs is calculated using the fisher_exact function from scipy.stats; this function returns the (p-value, odds-ratio) for each miRNA pair. 
 
