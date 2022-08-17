@@ -1,6 +1,6 @@
 # Querying miR2trait by miRNA
 
-Code::Query_by_miRNA.py:
+Code::Query_by_miRNA.py
 
 **Input**:
 1. Asks for the location of miRNA-Disease.pkl file 
