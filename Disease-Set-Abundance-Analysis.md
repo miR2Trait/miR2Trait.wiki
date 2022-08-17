@@ -1,10 +1,10 @@
 # Disease Set Abundance Analysis
 
-Code::Disease_Set_Analysis.py
+[Code::Disease_Set_Analysis.py](https://github.com/miR2Trait/miR2Trait/blob/master/Code/Disease_Set_Analysis.py)
 
 **Input**:
 
-1. Asks for the location of Disease-miRNA.pkl file 
+1. Asks for the location of [Disease-miRNA.pkl](https://github.com/miR2Trait/miR2Trait/blob/master/Data/Disease-miRNA.pkl) file 
 1. When prompted, Query diseases are entered one by one; when there are no more, just press Enter
 1. Asks for the minimum number of miRNA occurrences to search for
 
