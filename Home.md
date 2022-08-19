@@ -19,7 +19,7 @@ A description of each resource (data and code) associated with miR2Trait could b
 
 ## Data wikis:
 1. [Data: Processed Source data](https://github.com/miR2Trait/miR2Trait/wiki/Data::Processed-Source-data)
-2. [Data: pickled mappings](https://github.com/miR2Trait/miR2Trait/wiki/Data::pickled-mappings)
+2. [Data: miR2Trait mappings](https://github.com/miR2Trait/miR2Trait/wiki/Data::pickled-mappings)
 3. [Data: Spectrum widths](https://github.com/miR2Trait/miR2Trait/wiki/Data::Spectrum-widths)
 4. [Data: Adjacency networks](https://github.com/miR2Trait/miR2Trait/wiki/Data::Adjacency-Networks)
 5. [Data: Human miRNA catalogue from miRBase v22.1](https://github.com/miR2Trait/miR2Trait/wiki/Data::miRBase_human)
