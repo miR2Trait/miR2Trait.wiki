@@ -1,4 +1,4 @@
-Pickled mappings provided by miR2Trait:
+MiR2Trait mappings in readable CSV files:
 
 [miR2Trait_miRNA-map.zip](https://github.com/miR2Trait/miR2Trait/blob/master/Data/miR2Trait_miRNA-map.zip): readable CSV file of the miRNA-Disease mapping dictionary generated from miRDis.py
 
