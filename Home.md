@@ -22,7 +22,7 @@ A description of each resource (data and code) associated with miR2Trait could b
 2. [Data: miR2Trait mappings](https://github.com/miR2Trait/miR2Trait/wiki/Data::pickled-mappings)
 3. [Data: Spectrum widths](https://github.com/miR2Trait/miR2Trait/wiki/Data::Spectrum-widths)
 4. [Data: Adjacency networks](https://github.com/miR2Trait/miR2Trait/wiki/Data::Adjacency-Networks)
-5. [Data: Human miRNA catalogue](https://github.com/miR2Trait/miR2Trait/wiki/Data::miRBase_human)
+5. [Data: Human miRNA catalog](https://github.com/miR2Trait/miR2Trait/wiki/Data::miRBase_human)
 
 **Please be sure to cite us**:
 
