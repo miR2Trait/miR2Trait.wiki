@@ -2,7 +2,7 @@ Welcome to the **miR2Trait** wiki!
 
 **miR2Trait** is an integrated resource for investigating miRNA - disease associations.
 
-A description of each resource (data and code) associated with miR2Trait could be found by following the wiki links on the right-hand side. Alternatively:
+A description of each resource (data and code) associated with miR2Trait could be found below. Alternatively follow the wiki links on the right-hand side. 
 
 ## Code wikis:
 1. [Creating Python dictionary data structures of processed DisGeNET data](https://github.com/miR2Trait/miR2Trait/wiki/Dictionaries-of-processed-DisGeNET-data)
