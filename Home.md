@@ -26,7 +26,7 @@ A description of each resource (data and code) associated with miR2Trait could b
 
 **Please be sure to cite us**:
 
-Babu P and Palaniappan A. *miR2Trait: An integrated resource for investigating miRNA-disease associations*. 2019-2022
+Babu P and Palaniappan A. *miR2Trait: An integrated resource for investigating miRNA-disease associations*. PeerJ (accepted), 2022.
 
 Copyright (c), Poornima Babu and Ashok Palaniappan. 
 
