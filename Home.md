@@ -24,11 +24,9 @@ A description of each resource (data and code) associated with miR2Trait could b
 4. [Data: Adjacency networks](https://github.com/miR2Trait/miR2Trait/wiki/Data::Adjacency-Networks)
 5. [Data: Human miRNA catalog](https://github.com/miR2Trait/miR2Trait/wiki/Data::miRBase_human)
 
-**Please be sure to cite us**:
+**To cite**:
 
-Babu P and Palaniappan A. *miR2Trait: An integrated resource for investigating miRNA-disease associations*. PeerJ (accepted), 2022.
-
-Copyright (c), Poornima Babu and Ashok Palaniappan. 
+Babu P, Palaniappan A. 2022. miR2Trait: an integrated resource for investigating miRNA-disease associations. PeerJ 10:e14146 https://doi.org/10.7717/peerj.14146
 
 e-mail: apalania.at.scbt.sastra.edu
 
